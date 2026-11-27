@@ -1,6 +1,7 @@
 :root {
   color-scheme: light;
   --accent: #6d4aff;
+  --accent-text: #6d4aff;
   --border: #c9c9d1;
   --surface: #f6f6f9;
   --muted: #666;
@@ -11,6 +12,7 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     color-scheme: dark;
+    --accent-text: #a58fff;
     --border: #3a3a45;
     --surface: #1d1d25;
     --muted: #9a9aa8;
@@ -19,6 +21,7 @@
 
 :root[data-theme='dark'] {
   color-scheme: dark;
+  --accent-text: #a58fff;
   --border: #3a3a45;
   --surface: #1d1d25;
   --muted: #9a9aa8;

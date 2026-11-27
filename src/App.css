@@ -167,6 +167,7 @@ progress {
 
 .name {
   font-weight: 600;
+  color: var(--accent-text);
 }
 
 .copy {
