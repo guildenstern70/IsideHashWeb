@@ -1,5 +1,7 @@
 # Iside Hash
 
+<img src="/public/Screenshot.png" alt="Screenshot" width="500">
+
 IsideHasher is a web application that computes the hash code of any file (or of a piece of text) using:
 
 * MD5
@@ -8,6 +10,8 @@ IsideHasher is a web application that computes the hash code of any file (or of 
 * SHA-2 (SHA-512)
 * SHA-3 (Keccak)
 * SHA-3 (SHAKE)
+
+[Use it live here](https://isidehash.netlify.app/)
 
 ## Development
 
