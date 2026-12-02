@@ -135,7 +135,7 @@ export default function App() {
             className={mode === m ? 'active' : ''}
             onClick={() => setMode(m)}
           >
-            {m === 'text' ? 'Text' : 'File'}
+            {m === 'text' ? 'Text' : 'File…'}
           </button>
         ))}
       </div>
